@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" src="style.css">
+</head>
+<body>
+    
+
+    <h1>College Tech Fest 2026</h1>
+
+    <p>Register yourself for our exciting college event.</p>
+
+    <form>
+
+        <label>Participant Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Select Event:</label>
+
+        <select name="event" required>
+            <option value="">Choose Event</option>
+            <option>Coding Competition</option>
+            <option>Web Development</option>
+            <option>Quiz Competition</option>
+            <option>Robotics</option>
+        </select>
+
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+
+        <br><br>
+
+        <input type="checkbox" required>
+        I accept the terms and conditions.
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

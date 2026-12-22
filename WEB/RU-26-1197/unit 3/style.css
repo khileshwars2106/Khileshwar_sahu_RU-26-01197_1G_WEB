@@ -1,0 +1,60 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid navy;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px gray;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid navy;
+}
+
+.card h2 {
+    color: navy;
+}
+
+.course {
+    font-weight: bold;
+    color: green;
+}
+
+.card ul {
+    text-align: left;
+}
+
+/* Hover Effect */
+
+.card:hover {
+    background-color: lightyellow;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    .card {
+        width: 85%;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+}
